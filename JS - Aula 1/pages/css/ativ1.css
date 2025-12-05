@@ -1,0 +1,10 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nomeUs {
+    margin-left: 700px;
+    margin-top: 150px;
+}
